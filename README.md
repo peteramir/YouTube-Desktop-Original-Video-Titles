@@ -4,8 +4,7 @@ See video titles in the language the creator used, even when YouTube shows you a
 
 Channel pages, playlists, subscriptions, and watch pages stay unchanged. Your YouTube language settings, audio tracks, and subtitles stay the same too.
 
-[Full video titles in the YouTube TV interface with my TizenTube fork](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/raw/main/.github/assets/Disable_Automatic_Video_Title_Translation.jpg)
-
+<img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/raw/main/.github/assets/Disable_Automatic_Video_Title_Translation.jpg" alt="Oreginal Video Titles">
 ## How it works
 
 The userscript and Chrome extension use the same JavaScript. When a video card loads, the script reads the video ID from its link and asks YouTube’s oEmbed endpoint for the title. If the returned title differs, the script updates the card and its tooltip.
