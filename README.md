@@ -4,7 +4,7 @@ See video titles in the language the creator used, even when YouTube shows you a
 
 Channel pages, playlists, subscriptions, and watch pages stay unchanged. Your YouTube language settings, audio tracks, and subtitles stay the same too.
 
-[![Full video titles in the YouTube TV interface with my TizenTube fork](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/raw/main/.github/assets/Disable_Automatic_Video_Title_Translation.jpg)
+[Full video titles in the YouTube TV interface with my TizenTube fork](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/raw/main/.github/assets/Disable_Automatic_Video_Title_Translation.jpg)
 
 ## How it works
 
