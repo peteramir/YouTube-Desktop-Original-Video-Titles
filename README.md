@@ -6,11 +6,11 @@ Channel pages, playlists, subscriptions, and watch pages stay unchanged. Your Yo
 
 Before
 
-<img src="" alt="">
+<img src="https://github.com/peteramir/YouTube-Desktop-Original-Video-Titles/blob/main/Before.png" alt="Before">
 
 After
 
-<img src="" alt="">
+<img src="https://github.com/peteramir/YouTube-Desktop-Original-Video-Titles/blob/main/After.png" alt="After">
 
 ## How it works
 
