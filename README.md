@@ -58,9 +58,11 @@ The fork also lets you watch without ads, skip 10 seconds with one press of the 
 
 - [An alternative Youtube app for Samsung TVs Ad-free](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0)
 
+- [Youtube Desktop Playlist Grid](https://github.com/peteramir/YouTube-Desktop-Playlist-Grid)
+
 - [YouTube Desktop Word by Word Subtitles](https://github.com/peteramir/YouTube-Desktop-Word-by-Word-Subtitles)
 
-- [YouTube Desktop Premium Logo](https://github.com/peteramir/YouTube-Desktop-Premium-Logo)
+- [Youtube Desktop Premium Logo](https://github.com/peteramir/YouTube-Desktop-Premium-Logo)
 
 ## ⚠️ Disclaimer
 
